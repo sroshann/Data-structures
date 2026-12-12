@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx tsx src/BellmanFord.ts"
   },
   "repository": {
     "type": "git",
@@ -19,6 +20,6 @@
   },
   "homepage": "https://github.com/sroshann/Data-structures#readme",
   "dependencies": {
-    "roshan-graph-weighted": "^1.0.0"
+    "roshan-graph-weighted": "^1.0.1"
   }
 }
